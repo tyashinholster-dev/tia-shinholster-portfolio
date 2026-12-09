@@ -10,51 +10,23 @@
   <meta name="description"
     content="Explore Tia Shinholster's interaction design portfolio, featuring Souvla, Small Acts, and Travel Mode.">
 
+  <link rel="stylesheet" href="style.css">
+
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
     body {
-      margin: 0;
-      font-family: Arial, sans-serif;
       background: #F7F6F0;
-      color: #303735;
-      line-height: 1.7;
     }
 
-    header {
-      padding: 25px 8%;
-      border-bottom: 1px solid #E7EEE8;
-      font-weight: bold;
-      font-size: 20px;
-    }
-
-    main {
+    .home-main {
       max-width: 1050px;
       margin: 80px auto;
       padding: 0 25px;
       text-align: center;
     }
 
-    .eyebrow {
-      color: #668B76;
-      font-weight: bold;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      font-size: 13px;
-    }
-
-    h1 {
-      font-size: clamp(38px, 7vw, 64px);
-      line-height: 1.15;
-      margin: 20px 0;
-    }
-
     .intro {
       max-width: 650px;
       margin: 0 auto 45px;
-      color: #505753;
       font-size: 18px;
     }
 
@@ -71,12 +43,6 @@
       padding: 28px 22px;
       border-radius: 12px;
       border: 1px solid #E7EEE8;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .project:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 25px rgba(48, 55, 53, 0.08);
     }
 
     .project h2 {
@@ -85,26 +51,8 @@
     }
 
     .project p {
-      color: #505753;
+      min-height: 65px;
       font-size: 15px;
-      min-height: 48px;
-    }
-
-    .project-link {
-      display: inline-block;
-      margin-top: 12px;
-      background: #668B76;
-      color: #FFFFFF;
-      text-decoration: none;
-      padding: 10px 18px;
-      border-radius: 6px;
-      font-weight: bold;
-      font-size: 14px;
-      transition: background 0.3s ease;
-    }
-
-    .project-link:hover {
-      background: #506F5E;
     }
 
     .complete {
@@ -112,11 +60,6 @@
       padding: 40px 20px;
       background: #E7EEE8;
       border-radius: 12px;
-    }
-
-    .complete h2 {
-      font-size: 27px;
-      margin-top: 0;
     }
 
     .complete-button {
@@ -133,16 +76,9 @@
       background: #506F5E;
     }
 
-    footer {
-      padding: 25px;
-      text-align: center;
-      color: #505753;
-      font-size: 13px;
-    }
-
     @media (max-width: 700px) {
-      main {
-        margin: 55px auto;
+      .home-main {
+        margin: 45px auto;
       }
 
       .projects {
@@ -162,7 +98,7 @@
     Tia Shinholster
   </header>
 
-  <main>
+  <main class="home-main">
 
     <p class="eyebrow">Interaction Design Portfolio</p>
 
@@ -180,10 +116,11 @@
         <h2>Souvla</h2>
         <p>
           Remembers You — A personalized restaurant
-          ordering experience.
+          ordering experience designed around convenience,
+          discovery, and group coordination.
         </p>
-        <a class="project-link" href="souvla.html">
-          Explore Souvla Project
+        <a class="button" href="souvla.html">
+          Explore Souvla
         </a>
       </section>
 
@@ -191,21 +128,23 @@
         <h2>Small Acts</h2>
         <p>
           Everyday Wellness — Encouraging small,
-          meaningful daily practices.
+          meaningful daily practices through a
+          supportive digital experience.
         </p>
-        <a class="project-link" href="small-acts.html">
-          Explore Small Acts Project
+        <a class="button" href="small-acts.html">
+          Explore Small Acts
         </a>
       </section>
 
       <section class="project">
         <h2>Travel Mode</h2>
         <p>
-          Language for Travelers — Supporting
-          language learning through travel.
+          Language for Travelers — Supporting practical
+          language learning through real-world travel
+          situations.
         </p>
-        <a class="project-link" href="travel-mode.html">
-          Explore Travel Mode Project
+        <a class="button" href="travel-mode.html">
+          Explore Travel Mode
         </a>
       </section>
 
